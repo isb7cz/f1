@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-27T14:27:59.654359+01:00",
+  "updated_at": "2026-11-29T02:24:39.043521+01:00",
   "programmes": [
     {
       "title": "Formule 1 - Velká cena Qatar Airways Kataru 2026 (1. trénink)",
@@ -86,6 +86,6 @@
       "grand_prix": "Velká cena Etihad Airways Abú Dhabí 2026"
     }
   ],
-  "fetch_failed_at": "2026-11-28T20:03:30.022210+01:00",
+  "fetch_failed_at": null,
   "source": "https://tv.seznam.cz/"
 }
