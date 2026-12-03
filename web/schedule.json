@@ -1,20 +1,6 @@
 {
-  "updated_at": "2026-12-02T21:05:39.473949+01:00",
+  "updated_at": "2026-12-03T03:34:43.291528+01:00",
   "programmes": [
-    {
-      "title": "Formule 1 - úvodní studio 2026",
-      "start": "2026-11-29T16:00:00+01:00",
-      "end": "2026-11-29T16:50:00+01:00",
-      "kind": "intro",
-      "grand_prix": null
-    },
-    {
-      "title": "Formule 1 - Velká cena Qatar Airways Kataru 2026",
-      "start": "2026-11-29T16:50:00+01:00",
-      "end": "2026-11-29T18:50:00+01:00",
-      "kind": "race",
-      "grand_prix": "Velká cena Qatar Airways Kataru 2026"
-    },
     {
       "title": "Formule 1 - Velká cena Etihad Airways Abú Dhabí 2026 (1. trénink)",
       "start": "2026-12-04T10:25:00+01:00",
