@@ -1,20 +1,6 @@
 {
-  "updated_at": "2026-12-06T21:30:15.176055+01:00",
+  "updated_at": "2026-12-08T02:59:05.652518+01:00",
   "programmes": [
-    {
-      "title": "Formule 1 - Velká cena Etihad Airways Abú Dhabí 2026 (1. trénink)",
-      "start": "2026-12-04T10:25:00+01:00",
-      "end": "2026-12-04T11:40:00+01:00",
-      "kind": "practice",
-      "grand_prix": "Velká cena Etihad Airways Abú Dhabí 2026"
-    },
-    {
-      "title": "Formule 1 - Velká cena Etihad Airways Abú Dhabí 2026 (2. trénink)",
-      "start": "2026-12-04T13:55:00+01:00",
-      "end": "2026-12-04T15:15:00+01:00",
-      "kind": "practice",
-      "grand_prix": "Velká cena Etihad Airways Abú Dhabí 2026"
-    },
     {
       "title": "Formule 1 - Velká cena Etihad Airways Abú Dhabí 2026 (3. trénink)",
       "start": "2026-12-05T11:25:00+01:00",
@@ -44,6 +30,6 @@
       "grand_prix": "Velká cena Etihad Airways Abú Dhabí 2026"
     }
   ],
-  "fetch_failed_at": "2026-12-07T09:08:56.575119+01:00",
+  "fetch_failed_at": null,
   "source": "https://tv.seznam.cz/"
 }
